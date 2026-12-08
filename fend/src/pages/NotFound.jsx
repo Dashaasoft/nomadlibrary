@@ -1,0 +1,2 @@
+import { Link } from "react-router-dom";
+export default function NotFound(){return <div className="empty-state not-found"><div className="not-found-number">404</div><h2>Энэ хуудас олдсонгүй</h2><p>Хайсан хуудас тань байхгүй эсвэл шилжсэн байна.</p><Link to="/" className="button button-dark">Нүүр хуудас руу</Link></div>}

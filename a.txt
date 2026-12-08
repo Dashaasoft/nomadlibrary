@@ -1,0 +1,20 @@
+[
+  {
+    "series": "SERIES001",
+    "volumeNumber": 1,
+    "title": "Нэгдүгээр боть",
+    "pdfUrl": "/uploads/books/book1.pdf"
+  },
+  {
+    "series": "SERIES001",
+    "volumeNumber": 2,
+    "title": "Хоёрдугаар боть",
+    "pdfUrl": "/uploads/books/book2.pdf"
+  },
+  {
+    "series": "SERIES001",
+    "volumeNumber": 3,
+    "title": "Гуравдугаар боть",
+    "pdfUrl": "/uploads/books/book3.pdf"
+  }
+]
